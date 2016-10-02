@@ -26,7 +26,7 @@ _After_
 
 4) Tune the configuration file, based on your application requirements
 
-## A step-by-step example for whitelisting classes
+## A step-by-step tutorial on how to whitelist classes
 
 _Whitelisting_ is the safest approach to protect your application. In this configuration, SerialKiller will allow **approved** classes only. While look-ahead whitelisting provides a robust protection to modern applications, it requires complete enumeration of all Java classes exchanged by the application.   
 
